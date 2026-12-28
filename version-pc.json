@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "notes": "Revolut Investir : gain en dollars et effet du change, opérations dans leur devise, date du relevé corrigée, cours de New York en séance dès l'import.",
-  "file": "Patrimoine-PC-1.1.1.exe",
-  "size": 64907010,
-  "sha256": "5d43ebadddcafe41e1334f2338cc200a847e618e1a045837f9cfa51b2c592bb9",
-  "signature": "inkPCr430WfQyoXiMI5yrwQrrio5treq2du7AmmbNbfUc6sG4PYXDYBHGQLm2R4TJr4TmDDb+/5pKifKSCoOVwfzihTkIdd+DTrywqSE3miG5q8ySfGqeAJVUh+eFJLpuWLbv9FQJZbTbyWgOu6Vm+f1s2amjkZXbOzFJMHYj+9n+HTFSUiG/0R9bBoTsmmt3SdHHNhOWKwNj7/wOtN4gIr7CV4NJYuN9jFzz4jZANZjLqv2MixZGvD0JOGhUaPT9Uc+1LP0clXaI7w6NrOhC9ztwfj9jhnpgBBTpgRirCjdZEWq5s+WXlUAM1j787+byIIVmU6N5RMLJKNSJfSdYtrtoP3pHBAv/ACjAo6by+k2UAWZ7AIpL/oNknRluKKUzC8TJ3IAi3kidoujlcrpgKigQV+5GEOJwb1Esn9Q4QfpteMU+t6veQYgVFRusf0kX5LBIklC4XzQOVMgyDpsWYcN3igaGLQsaGp3mJVCcS+4nFFOhABjmEjQDm+GGZQ4"
+  "versionCode": 4,
+  "versionName": "1.2.0",
+  "notes": "Cours de Paris officiels d'Euronext, sans clé ni limite, 15 minutes après l'échange. Titres américains en direct avec une clé Finnhub gratuite. Mise à jour toutes les 5 minutes quand l'app est ouverte.",
+  "file": "Patrimoine-PC-1.2.0.exe",
+  "size": 64940015,
+  "sha256": "609c140da155c107dc5f37cf3ea3224d5580e0a338b123f49e771c63fbd7710e",
+  "signature": "GGbp3Jn1syM39PD6sPN8weR3chrmCYKwz9Hx0rHS4tRXf/UVmMRdqKooaz7kZH8ABLp6tkv0CsiBVvdoJMxfHDVLRYcAxRJGuT1JV0BcvNgpvrUHtHOZ7B984SzEWenQXcDYPJJUv21NEe7eo7fXX/o+Qknj9sj/4iN22nxGjBy0B5MzJrjzHyPIlAQPKPOYRyqjXZic9WZ1ldDlX46efnk+tRYBr0FOT0bOTrfeN6ut/swLZtWMU7FCbYaSgyx1FLJoZd6NXQXMg7I4koH5Wm7EhlV0ZbSS+wdUDu1hXrnyBT2rPgWTaa94HYdHb1u01Mqy1b+k6O815uyrUYnkadeRQjFGohVsScPWVRxLCqOxJTyB5mSM61S7XplAacH4R5O+45B07+V7C76fh/ETH6ZlHmUml52qR/mwgjgdOAVY1eWSagkWQu9UwTb0aw3v426eyfANykeP2qMS0TL3NdL/hcfxEbe6ahccTpHXmKX1lhKisnX4elm0UD60ODLa"
 }
