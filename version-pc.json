@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "notes": "Compte de courtage Revolut : import du relevé, titres en dollars.",
-  "file": "Patrimoine-PC-1.1.0.exe",
-  "size": 64899331,
-  "sha256": "eee6acda332ed4fd52f1607da45b468f63307e5c7732dfd3f5ebdd0aff68e03b",
-  "signature": "b0sNQNxs/+uM5hD4rNpL7hIjwdnUoQ7KUdfAEQ2GAijKR5Y8Yn6WsX7ykA7cTREd0W/7Y1RWzrXY2NgsngDLSXHchkFeJ/RVrfJLomZexcci0L+VEZxkI/QNSxznEDXk8gaKNr6M/uP6Wp8Vwu4kFzFHpD0BAM3W+Jadp/1dblcSDt/jB5AGdWf9tRF5a7HKDXOeuyqrVt/ZFoka7tUxbZC+lGO7mOZaJTdp8CRKCyEXb76QZgmukX3OKNqm0f1egWIy51vZ/E4LMNIhyFtVdoM8j0Q6liWeE8OOt81HZoH1fpNlhMAlOYdZOmFH0nctchMVflKu1qzNK3uOK//G38WKx9dbCi156R/abmWvPiI5HWPN+nGtbivnSTxEVwz6YaysiaqJH4ijgpKGG6wtbUYUdjU8mgUu5a07CHeVZwKvGg0wvWcJd2om/VjEz8vpN8QzeNDnV4Vzm/HZmqUGwXWNOvvNp11kE3Ea4QDnAriUTCp0sM1Nh9myGG+1vn2l"
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "notes": "Revolut Investir : gain en dollars et effet du change, opérations dans leur devise, date du relevé corrigée, cours de New York en séance dès l'import.",
+  "file": "Patrimoine-PC-1.1.1.exe",
+  "size": 64907010,
+  "sha256": "5d43ebadddcafe41e1334f2338cc200a847e618e1a045837f9cfa51b2c592bb9",
+  "signature": "inkPCr430WfQyoXiMI5yrwQrrio5treq2du7AmmbNbfUc6sG4PYXDYBHGQLm2R4TJr4TmDDb+/5pKifKSCoOVwfzihTkIdd+DTrywqSE3miG5q8ySfGqeAJVUh+eFJLpuWLbv9FQJZbTbyWgOu6Vm+f1s2amjkZXbOzFJMHYj+9n+HTFSUiG/0R9bBoTsmmt3SdHHNhOWKwNj7/wOtN4gIr7CV4NJYuN9jFzz4jZANZjLqv2MixZGvD0JOGhUaPT9Uc+1LP0clXaI7w6NrOhC9ztwfj9jhnpgBBTpgRirCjdZEWq5s+WXlUAM1j787+byIIVmU6N5RMLJKNSJfSdYtrtoP3pHBAv/ACjAo6by+k2UAWZ7AIpL/oNknRluKKUzC8TJ3IAi3kidoujlcrpgKigQV+5GEOJwb1Esn9Q4QfpteMU+t6veQYgVFRusf0kX5LBIklC4XzQOVMgyDpsWYcN3igaGLQsaGp3mJVCcS+4nFFOhABjmEjQDm+GGZQ4"
 }
