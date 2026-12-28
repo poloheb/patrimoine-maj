@@ -1,3 +1,3 @@
 # Patrimoine
 
-Fichiers de mise à jour de l'app Android Patrimoine. L'app les lit elle-même.
+Fichiers de mise à jour de l'app Patrimoine, pour Android et Windows. L'app les lit elle-même.
