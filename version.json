@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.1.0",
-  "notes": "Synchronisation avec le PC, par un fichier chiffré dans ton dépôt GitHub privé.",
-  "file": "Patrimoine-1.1.0.apk",
-  "size": 12908464,
-  "sha256": "4f3f9e0e84bb7f02ed599c223a1b15e87d05e0086cf22ed6dc796a3fc96110ab"
+  "versionCode": 7,
+  "versionName": "1.2.0",
+  "notes": "Compte de courtage Revolut : import du relevé, cours de New York, dollars convertis en euros.",
+  "file": "Patrimoine-1.2.0.apk",
+  "size": 12924852,
+  "sha256": "e1b05048f584971dd853ea811f6e7f6e36823e37e8c6719b59f249a39db11304"
 }

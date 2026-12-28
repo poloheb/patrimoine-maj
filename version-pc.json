@@ -1,9 +1,9 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "notes": "Première version pour Windows.",
-  "file": "Patrimoine-PC-1.0.0.exe",
-  "size": 64873816,
-  "sha256": "a2979061f24abcc243bc60700e280d2dff9a0f006b5744c04f391fd67968250a",
-  "signature": "xxXrCj8N2c3ajP3iby2/ZaZaHXHR37llaicA1UwQDc3owRUf/WM+D7gFcPubMYtoMFwyeYf04tmCsnIv0HiRqTsjkoZBC26JW9OApDOOeuqLTsBccjdjQlX7tvik2U7Yu0PF4EV1RGkx3yo9JqAQVIL0gPheuOsDRr+zgGrhqmyCs5G/G/L/ykIhI/XiduhESSr7N37fwiBLFK4PmeO2Xc9XDuRoLMJR+ShFhqnkgZ9qU/0nDWwg5B+HFgTS65n3ZTVo70wDo12hYWkdbmTC/vOFyzGG2EpKUUcda/e0RXKum/4oW0Oueg+zKCzTOxvVxnkD8V2YUZz5b111h+7hMveP5vmz/P+94UCRJ52jX3NsCQRnXZE22xT5B8+F0XsqeT8QXsDNkevEP0qwCFttY52dm9h4YsSqvbRh/XgGmlAb1crprVOPADzP6FcmlVGxHAH8vKe7ZspysX/TKNjZohQ3gfe+0YahZMdpfFerVkR3Z3DABHHNdjQrSlN5OPOH"
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "notes": "Compte de courtage Revolut : import du relevé, titres en dollars.",
+  "file": "Patrimoine-PC-1.1.0.exe",
+  "size": 64899331,
+  "sha256": "eee6acda332ed4fd52f1607da45b468f63307e5c7732dfd3f5ebdd0aff68e03b",
+  "signature": "b0sNQNxs/+uM5hD4rNpL7hIjwdnUoQ7KUdfAEQ2GAijKR5Y8Yn6WsX7ykA7cTREd0W/7Y1RWzrXY2NgsngDLSXHchkFeJ/RVrfJLomZexcci0L+VEZxkI/QNSxznEDXk8gaKNr6M/uP6Wp8Vwu4kFzFHpD0BAM3W+Jadp/1dblcSDt/jB5AGdWf9tRF5a7HKDXOeuyqrVt/ZFoka7tUxbZC+lGO7mOZaJTdp8CRKCyEXb76QZgmukX3OKNqm0f1egWIy51vZ/E4LMNIhyFtVdoM8j0Q6liWeE8OOt81HZoH1fpNlhMAlOYdZOmFH0nctchMVflKu1qzNK3uOK//G38WKx9dbCi156R/abmWvPiI5HWPN+nGtbivnSTxEVwz6YaysiaqJH4ijgpKGG6wtbUYUdjU8mgUu5a07CHeVZwKvGg0wvWcJd2om/VjEz8vpN8QzeNDnV4Vzm/HZmqUGwXWNOvvNp11kE3Ea4QDnAriUTCp0sM1Nh9myGG+1vn2l"
 }
