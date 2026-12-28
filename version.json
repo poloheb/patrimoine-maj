@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "notes": "Recherche des mises à jour dans les Réglages.",
-  "file": "Patrimoine-1.0.4.apk",
-  "size": 12859316,
-  "sha256": "3fe40963eee51f69282042b6ac9f7717fffebe9559ef21426f4d65f513896d15"
+  "versionCode": 6,
+  "versionName": "1.1.0",
+  "notes": "Synchronisation avec le PC, par un fichier chiffré dans ton dépôt GitHub privé.",
+  "file": "Patrimoine-1.1.0.apk",
+  "size": 12908464,
+  "sha256": "4f3f9e0e84bb7f02ed599c223a1b15e87d05e0086cf22ed6dc796a3fc96110ab"
 }
