@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.4.0",
-  "notes": "Nouveau widget « Patrimoine : ma journée » : la courbe et le rendement du jour de tes titres cotés, sans aucun montant.",
-  "file": "Patrimoine-1.4.0.apk",
-  "size": 12975448,
-  "sha256": "62533ebc09bb3993d130218c1dd72693903c07eb906c8b69e98b0df518c11687"
+  "versionCode": 11,
+  "versionName": "1.4.1",
+  "notes": "Widget « ma journée » : mise à jour corrigée, taille 2x2, courbe sur toute la largeur avec l'heure du dernier cours de Bourse sous le dernier point.",
+  "file": "Patrimoine-1.4.1.apk",
+  "size": 12976440,
+  "sha256": "e58f7d0eaa921b055bd232cd80bb0cfdf446670cc8fef3f998fb0fe186a80328"
 }
