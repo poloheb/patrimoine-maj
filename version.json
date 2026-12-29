@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.6.0",
-  "notes": "Versements, souscriptions et messages de Bricks et de La Première Brique récupérés chaque jour depuis les e-mails, par la synchronisation GitHub. Alerte projets étendue à Bricks, avec la date de lancement.",
-  "file": "Patrimoine-1.6.0.apk",
-  "size": 13009208,
-  "sha256": "319a916e773c5b8b733b272c96ae3bef61ef1c86ba2eb435db087dfc7153c7a3"
+  "versionCode": 15,
+  "versionName": "1.7.0",
+  "notes": "Votes à faire sur Bricks et La Première Brique dans « À surveiller », avec leur date limite et des rappels. Le bouton « J'ai voté » les retire de tous tes appareils.",
+  "file": "Patrimoine-1.7.0.apk",
+  "size": 13025592,
+  "sha256": "6b59cdccf9bb6996fec765a3ee71f6592cdd4f41451fd22568a31cfdbc86b843"
 }
