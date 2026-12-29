@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.5.0",
-  "notes": "Alerte des nouveaux projets de La Première Brique à plus de 8 % par an, seulement si le LDDS atteint 12 000 € et si le compte courant dépasse 250 €. À vérifier dans Réglages, « Nouveaux projets ».",
-  "file": "Patrimoine-1.5.0.apk",
-  "size": 12992824,
-  "sha256": "979af41f0f7e95974c59d3bc71c987d20d7b0db13d73d220a8a03c5d0b115363"
+  "versionCode": 14,
+  "versionName": "1.6.0",
+  "notes": "Versements, souscriptions et messages de Bricks et de La Première Brique récupérés chaque jour depuis les e-mails, par la synchronisation GitHub. Alerte projets étendue à Bricks, avec la date de lancement.",
+  "file": "Patrimoine-1.6.0.apk",
+  "size": 13009208,
+  "sha256": "319a916e773c5b8b733b272c96ae3bef61ef1c86ba2eb435db087dfc7153c7a3"
 }
