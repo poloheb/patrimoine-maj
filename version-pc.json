@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3.0",
-  "notes": "Votes à faire dans « À surveiller » et messages de Bricks et de La Première Brique, partagés avec le téléphone.",
-  "file": "Patrimoine-PC-1.3.0.exe",
-  "size": 65052120,
-  "sha256": "fd065e57b6898ce78b1d341024828ddf0efd248839b8b0e1353a7b461459f593",
-  "signature": "SN3sGkwu6/hHX/QGPBsDYgiZfWnu2qzw3PAkVE4QVveywAAG8hutGmJ/xIlnuCYLnPoZpqDt4oZZqxJc7h8M5NpW6me/aVj5DLv/B57h9Cpm2/FzsSm/3+6iWNiM+tUgqbB8dy5Jg9kqpFQnCbx/NXRzeOHBNww3hkueiB2yDcPLAOxoCp6ZHHw/JHWP12eiWZf8Kgu9RAhzW3yxzlWD8MNmVPvJpXT+ArQKIVlMqR9G2s54fYiizeaF+mw36OJDfw8oo8zJtydV+6FHZpvSTB/uYgEielucsJSopfFWOLl1mgj/xE1T/0UWvbyAx6DaP1P7HmnKxrFtJivO/snTdeTg/akSBRvagwTMjK1t6z11d5Z9shCCFAOB+JZJdn6jf6s3yDv0NnDzdJqW9ksKJ5LXsa2eemP2YcxJabc0Gry2AKNbcVXIFQkI8vBi/CJ56/lXmOO8Ct76r/F8HWhaFG1VIfjo4U2orVKA/iG680Xgx5RwtepL9v6J+cnj/il+"
+  "versionCode": 6,
+  "versionName": "1.4.0",
+  "notes": "Nouveau design : couleurs, polices, icônes et animations refaites, accueil en deux colonnes réorganisé. Tes données et les calculs ne changent pas.",
+  "file": "Patrimoine-PC-1.4.0.exe",
+  "size": 65253240,
+  "sha256": "eed6d2b824ae51dc9f441349f638a6f6015d6d73fdb6b5c1c00b8a4630fc6990",
+  "signature": "INMkj7aTZ/XRNj3K0RE3Z+aL+/TeT48rdf/NABTUuz/WgD88vRgLYjGBcyxDHxlZxAq+LJNEha3iwzBh4lLe4MrU3QdpkEojhWmroXFz4sbVgP8DdmJHq2zlxkveqr/KPvfAFfjU0n2NqV7bE3ZW7IJH7yVsN9UVL89GgLlTSEH3ViM2lUP3muaCet97PTyL7cxZEAXK/5hrfJ7BCXACdtMSiNKZPlwb3p+5gVRoyYPPm3f/ta2kL36YgbL+KmHoHJ2c3akF9dWfGtG4DIDWnagzd5k1YUB+/lxfFk2VjozLBF7p6yNxNtusHrnf1NJzBFd0jpeAE1MYKoiikMJXK160B1AolWMrZCmKEfTwJ/YTKR6yi7qSwygyx4/K7cDeadzr0M+DbS0Fr0INk6Fw9ZfIxol3iEaDosU1GktLA9KnkHiq6jV+eIWtsKhei5pheFh9ozd9S6NoEmJy0tiZ923Qsmdj5QmjfqsgMBpD4em0zZ/AiWOoZMfpP04tV+Oj"
 }

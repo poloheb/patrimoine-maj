@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "1.7.0",
-  "notes": "Votes à faire sur Bricks et La Première Brique dans « À surveiller », avec leur date limite et des rappels. Le bouton « J'ai voté » les retire de tous tes appareils.",
-  "file": "Patrimoine-1.7.0.apk",
-  "size": 13025592,
-  "sha256": "6b59cdccf9bb6996fec765a3ee71f6592cdd4f41451fd22568a31cfdbc86b843"
+  "versionCode": 16,
+  "versionName": "1.8.0",
+  "notes": "Nouveau design : couleurs, polices, icônes, animations et widgets refaits, en clair et en sombre. Tes données et les calculs ne changent pas.",
+  "file": "Patrimoine-1.8.0.apk",
+  "size": 13237975,
+  "sha256": "d89abaefa497f94da591fb38b3f13739d6751dbc825040f2c8a1119a17ce2834"
 }
