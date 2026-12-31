@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "1.9.0",
-  "notes": "Intérêts des livrets : saisis le taux et le montant reçu depuis la fiche du livret. Nouveau bloc « Rendement total par année » sur l'accueil, livrets compris. Tes données ne changent pas.",
-  "file": "Patrimoine-1.9.0.apk",
-  "size": 13254355,
-  "sha256": "ee4dae174511a2049f17203e31f08ce0ded9cdcca4247d6fdaa7cd2ff61381cd"
+  "versionCode": 20,
+  "versionName": "1.11.0",
+  "notes": "Nouvel onglet Budget : ce que tu gagnes, ce que tu dépenses, dans quoi, tes abonnements et les points à surveiller. Alerte quand de l'argent dort sur Bricks ou La Première Brique. Mets à jour le téléphone et le PC, puis reconnecte tes banques dans Réglages pour récupérer plus d'historique. Tes données ne changent pas.",
+  "file": "Patrimoine-1.11.0.apk",
+  "size": 13385431,
+  "sha256": "1d77681bce148153224cefa89ec97e37f75e6455d29bc69a6ffdedc02129a91e"
 }
