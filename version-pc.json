@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.0",
-  "notes": "Nouveau design : couleurs, polices, icônes et animations refaites, accueil en deux colonnes réorganisé. Tes données et les calculs ne changent pas.",
-  "file": "Patrimoine-PC-1.4.0.exe",
-  "size": 65253240,
-  "sha256": "eed6d2b824ae51dc9f441349f638a6f6015d6d73fdb6b5c1c00b8a4630fc6990",
-  "signature": "INMkj7aTZ/XRNj3K0RE3Z+aL+/TeT48rdf/NABTUuz/WgD88vRgLYjGBcyxDHxlZxAq+LJNEha3iwzBh4lLe4MrU3QdpkEojhWmroXFz4sbVgP8DdmJHq2zlxkveqr/KPvfAFfjU0n2NqV7bE3ZW7IJH7yVsN9UVL89GgLlTSEH3ViM2lUP3muaCet97PTyL7cxZEAXK/5hrfJ7BCXACdtMSiNKZPlwb3p+5gVRoyYPPm3f/ta2kL36YgbL+KmHoHJ2c3akF9dWfGtG4DIDWnagzd5k1YUB+/lxfFk2VjozLBF7p6yNxNtusHrnf1NJzBFd0jpeAE1MYKoiikMJXK160B1AolWMrZCmKEfTwJ/YTKR6yi7qSwygyx4/K7cDeadzr0M+DbS0Fr0INk6Fw9ZfIxol3iEaDosU1GktLA9KnkHiq6jV+eIWtsKhei5pheFh9ozd9S6NoEmJy0tiZ923Qsmdj5QmjfqsgMBpD4em0zZ/AiWOoZMfpP04tV+Oj"
+  "versionCode": 7,
+  "versionName": "1.5.0",
+  "notes": "Intérêts des livrets : saisis le taux et le montant reçu depuis la fiche du livret. Nouveau bloc « Rendement total par année » sur l'accueil, livrets compris. Tes données ne changent pas.",
+  "file": "Patrimoine-PC-1.5.0.exe",
+  "size": 65286590,
+  "sha256": "8242785bbe61b69856365b3194e12eee3a2e0f72a55bf05c56505105f3262dc9",
+  "signature": "Ayd1ddivew5UNoM7TWqgpd6JG+yovJjosY7eIng5KHuM6QPiCrCUHHEngVRA5/FaILZAYLZ8KPIR8jy8x57cMJv++BTbRc9iJJKAKdVfqLfw4gMERat/msiyv/OC/cC1dtPps3NeqrjkMF4BLQOzxFDh/m2HjixMlnoYzNM1vTmU5YsWXkKIwwsbZ4Y4umaAeiSXbrFWKKmqUeBPQgJbQBhrmjIB1EkiByXqckMi1AO7exdBkAwFMNrPeJ1kTeKauFeZJNc0kskKXu0+Z4EclHAxlFrzncEIFPriN7GCBBCJhdmi7klFfY1bc7njNVOJ9qC1zTOWp96h0vncyVLHYwMEVUIpEcIAcrn3o3QpEgYKecF4nwvaUFeMG6ydY79FXEHSEh0Xzfi6GGxdIl/7QzMo+NI56lUmslssx6hBOhea6ffrQ56nOY2EpNK6wWVqjPcF9CfwAVqwo7bCplhmk2fKTHavKw6m1zvob+6xV459ujZAl/59JE/ndT/4Hei8"
 }

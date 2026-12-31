@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "1.8.0",
-  "notes": "Nouveau design : couleurs, polices, icônes, animations et widgets refaits, en clair et en sombre. Tes données et les calculs ne changent pas.",
-  "file": "Patrimoine-1.8.0.apk",
-  "size": 13237975,
-  "sha256": "d89abaefa497f94da591fb38b3f13739d6751dbc825040f2c8a1119a17ce2834"
+  "versionCode": 18,
+  "versionName": "1.9.0",
+  "notes": "Intérêts des livrets : saisis le taux et le montant reçu depuis la fiche du livret. Nouveau bloc « Rendement total par année » sur l'accueil, livrets compris. Tes données ne changent pas.",
+  "file": "Patrimoine-1.9.0.apk",
+  "size": 13254355,
+  "sha256": "ee4dae174511a2049f17203e31f08ce0ded9cdcca4247d6fdaa7cd2ff61381cd"
 }
